@@ -1,0 +1,16 @@
+# Never track caches
+.gradle/
+node_modules/
+backend/node_modules/
+
+# Env
+.env
+backend/.env
+
+# Build
+build/
+dist/
+
+# OS
+Thumbs.db
+.DS_Store
