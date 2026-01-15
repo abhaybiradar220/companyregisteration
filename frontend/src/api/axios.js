@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const api = axios.create({
-  baseURL: https://companyregisteration.onrender.com,
+  baseURL: "https://companyregisteration.onrender.com",
 });
 
 // Add token to requests if logged in
